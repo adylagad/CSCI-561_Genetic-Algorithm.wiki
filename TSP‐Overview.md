@@ -10,7 +10,7 @@ Understanding the classic optimization problem this framework solves.
 
 ### Simple Example
 
-````
+```
 
 4 cities: A, B, C, D
 
@@ -141,10 +141,9 @@ Triangle inequality holds: d(A,C) ≤ d(A,B) + d(B,C)
 
      B
     /|\
-
-5/ | \4
-/ | \
-A 3 | C
+  5/ | \4
+   / | \
+ A 3 | C
 
 Direct A→C (3) ≤ Via B: A→B→C (5+4)
 
