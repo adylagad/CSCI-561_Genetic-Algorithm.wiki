@@ -23,7 +23,6 @@ A **genetic algorithm (GA)** is an optimization technique inspired by natural ev
 
 ### The Evolution Cycle
 
-````
 
 1. CREATE
    ↓
@@ -271,7 +270,6 @@ Can't explore new possibilities, misses better solutions.
 Answer: Converges too fast to local optimum!
 Needs population diversity to escape.
 
-````
 
 ## 🆚 GA vs Other Approaches
 
@@ -329,7 +327,7 @@ Run the algorithm and watch the cost decrease:
 
 ```bash
 python main.py
-````
+```
 
 Notice how:
 
