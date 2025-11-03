@@ -23,13 +23,10 @@ A professional, modular framework for solving the Traveling Salesman Problem usi
 
 ### For Developers
 1. [Architecture Deep Dive](Architecture‐Deep‐Dive) - Understand the codebase
-2. [API Reference](API-Reference) - Complete API documentation
-3. [Custom Operators Tutorial](Custom-Operators) - Create your own operators
-4. [Performance Tuning](Performance-Tuning) - Optimize your GA
+2. [Custom Operators Tutorial](Custom‐Operators) - Create your own operators
+3. [Performance Tuning](Performance‐Tuning) - Optimize your GA
 
 ### Reference
-- [Configuration Options](Config-Reference) - All available settings
-- [Type System](Type-System) - Type definitions and usage
 - [FAQ](FAQ) - Common questions answered
 
 ## 🎯 Design Philosophy
