@@ -39,6 +39,7 @@ python test_ga.py
 
 You should see:
 
+```
 test_euclidean_distance (__main__.TestUtilityFunctions) ... ok
 test_read_input (__main__.TestUtilityFunctions) ... ok
 ...
@@ -46,6 +47,7 @@ test_read_input (__main__.TestUtilityFunctions) ... ok
 🎉 ALL TESTS PASSED! 🎉
 Ran 40 tests successfully
 ======================================================================
+```
 
 **Time:** 30 seconds
 
@@ -61,6 +63,7 @@ python main.py
 
 You'll see output like this:
 
+```
 2025-11-03 10:15:23 - Reading input from: input/input1.txt
 2025-11-03 10:15:23 - Loaded 500 cities
 2025-11-03 10:15:23 - Starting Genetic Algorithm...
@@ -91,6 +94,7 @@ Algorithm Statistics:
   Worst Cost: 78901.45
   Converged: True
 ================================================================
+```
 
 ## 📊 Understanding the Results
 
@@ -168,7 +172,9 @@ See [Performance Tuning Guide](Performance-Tuning-Guide)
 
 **Problem:**
 
+```
 ModuleNotFoundError: No module named 'genetic_algorithm'
+```
 
 **Solution:**
 Make sure you're in the project root directory:
