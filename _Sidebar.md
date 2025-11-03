@@ -39,3 +39,5 @@
 ### 🔗 Links
 - [GitHub Repo](https://github.com/adylagad/CSCI-561_Genetic-Algorithm)
 - [Issues](https://github.com/adylagad/CSCI-561_Genetic-Algorithm/issues)
+
+---
