@@ -18,7 +18,6 @@ Get your genetic algorithm running in **5 minutes**!
 git clone https://github.com/adylagad/CSCI-561_Genetic-Algorithm.git
 cd CSCI-561_Genetic-Algorithm
 ```
-````
 
 **Time:** 1 minute
 
