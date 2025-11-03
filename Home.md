@@ -8,7 +8,7 @@ A professional, modular framework for solving the Traveling Salesman Problem usi
 
 ## 🚀 Quick Links
 
-- **New to Genetic Algorithms?** → [GA-Explained](GA-Explained)
+- **New to Genetic Algorithms?** → [GA Explained](GA-Explained)
 - **Want to run the code?** → [Quick Start Tutorial](Quick-Start-Tutorial)
 - **Need to customize?** → [Custom Operators Tutorial](Custom-Operators)
 - **Having issues?** → [Troubleshooting](Troubleshooting)
