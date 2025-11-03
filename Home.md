@@ -11,18 +11,18 @@ A professional, modular framework for solving the Traveling Salesman Problem usi
 - **New to Genetic Algorithms?** → [GA Explained](GA‐Explained)
 - **Want to run the code?** → [Quick Start Tutorial](Quick‐Start‐Tutorial)
 - **Need to customize?** → [Custom Operators Tutorial](Custom‐Operators)
-- **Having issues?** → [Troubleshooting](Troubleshooting)
+- **Having issues?** → [Troubleshooting](FAQ)
 
 ## 📚 Documentation Sections
 
 ### For Beginners
-1. [Installation Guide](Installation-Guide) - Set up your environment
-2. [Quick Start Tutorial](Quick-Start-Tutorial) - Run your first GA in 5 minutes
+1. [Installation Guide](Installation‐Guide) - Set up your environment
+2. [Quick Start Tutorial](Quick‐Start‐Tutorial) - Run your first GA in 5 minutes
 3. [GA Explained](GA‐Explained) - Understand how genetic algorithms work
-4. [TSP Overview](TSP-Overview) - Learn about the traveling salesman problem
+4. [TSP Overview](TSP‐Overview) - Learn about the traveling salesman problem
 
 ### For Developers
-1. [Architecture Deep Dive](Architecture-Deep-Dive) - Understand the codebase
+1. [Architecture Deep Dive](Architecture‐Deep‐Dive) - Understand the codebase
 2. [API Reference](API-Reference) - Complete API documentation
 3. [Custom Operators Tutorial](Custom-Operators) - Create your own operators
 4. [Performance Tuning](Performance-Tuning) - Optimize your GA
