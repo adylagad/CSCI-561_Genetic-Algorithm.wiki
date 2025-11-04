@@ -10,7 +10,7 @@ A professional genetic algorithm framework for solving the Traveling Salesman Pr
 
 ### What is a genetic algorithm?
 
-An optimization technique inspired by evolution. It creates a "population" of solutions that evolve over generations to find better solutions. See [GA Explained](GA-Explained) for details.
+An optimization technique inspired by evolution. It creates a "population" of solutions that evolve over generations to find better solutions. See [GA Explained](GA‐Explained) for details.
 
 ### What is TSP?
 
@@ -35,7 +35,7 @@ cd CSCI-561_Genetic-Algorithm
 python main.py
 ```
 
-See [Quick Start Tutorial](Quick-Start-Tutorial) for details.
+See [Quick Start Tutorial](Quick‐Start‐Tutorial) for details.
 
 ### What are the prerequisites?
 
@@ -81,7 +81,7 @@ If you must:
 2. **Better quality:** Increase `population_size_multiplier` to 2.0
 3. **Stuck in local optima:** Increase `mutation_rate` to 0.05
 
-See [Configuration Reference](Configuration-Reference).
+See [Configuration Reference](Configuration‐Reference).
 
 ### What's a good mutation rate?
 
@@ -128,7 +128,7 @@ Only use Random if you want unbiased initial population.
 3. **Better init:** Use `NearestNeighborInitializer`
 4. **Different operators:** Try `PMXCrossover`
 
-See [Performance Tuning](Performance-Tuning-Guide).
+See [Performance Tuning](Performance‐Tuning‐Guide).
 
 ### Algorithm isn't converging
 
@@ -223,7 +223,7 @@ result = ga.run(cities, tour_size)
 
 ### How do I create custom operators?
 
-See [Custom Operators Tutorial](Custom-Operators-Tutorial).
+See [Custom Operators Tutorial](Custom‐Operators‐Tutorial).
 
 **Quick example:**
 
@@ -282,7 +282,7 @@ genetic_algorithm/
 └── utils/         # Helper functions
 ```
 
-See [Architecture Deep Dive](Architecture-Deep-Dive).
+See [Architecture Deep Dive](Architecture‐Deep‐Dive).
 
 ### What design patterns are used?
 
@@ -306,11 +306,11 @@ See [Architecture Deep Dive](Architecture-Deep-Dive).
 
 **Learning path:**
 
-1. Read [GA Explained](GA-Explained) - Understand basics
-2. Try [Quick Start Tutorial](Quick-Start-Tutorial) - Run the code
-3. Read [TSP Overview](TSP-Overview) - Understand the problem
+1. Read [GA Explained](GA‐Explained) - Understand basics
+2. Try [Quick Start Tutorial](Quick‐Start‐Tutorial) - Run the code
+3. Read [TSP Overview](TSP‐Overview) - Understand the problem
 4. Experiment with parameters
-5. Try [Custom Operators Tutorial](Custom-Operators-Tutorial)
+5. Try [Custom Operators Tutorial](Custom‐Operators‐Tutorial)
 
 ### What should I know about Python?
 
@@ -330,8 +330,8 @@ See [Architecture Deep Dive](Architecture-Deep-Dive).
 
 **Core concepts:**
 
--   Genetic algorithms (see [GA Explained](GA-Explained))
--   TSP problem (see [TSP Overview](TSP-Overview))
+-   Genetic algorithms (see [GA Explained](GA‐Explained))
+-   TSP problem (see [TSP Overview](TSP‐Overview))
 -   Fitness functions
 -   Population-based search
 
@@ -432,10 +432,10 @@ for config in configs:
 
 **In this wiki:**
 
--   [GA Explained](GA-Explained) - Algorithm basics
--   [TSP Overview](TSP-Overview) - Problem details
--   [Performance Tuning](Performance-Tuning-Guide) - Optimization
--   [Custom Operators](Custom-Operators-Tutorial) - Extensions
+-   [GA Explained](GA‐Explained) - Algorithm basics
+-   [TSP Overview](TSP‐Overview) - Problem details
+-   [Performance Tuning](Performance‐Tuning‐Guide) - Optimization
+-   [Custom Operators](Custom‐Operators‐Tutorial) - Extensions
 
 **External resources:**
 
@@ -446,7 +446,7 @@ for config in configs:
 ### Still have questions?
 
 1. Check [Troubleshooting](Troubleshooting)
-2. Review [Configuration Reference](Configuration-Reference)
+2. Review [Configuration Reference](Configuration‐Reference)
 3. Open an issue on GitHub
 
 ---
