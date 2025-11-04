@@ -672,7 +672,7 @@ print(f"Converged at generation: {stats['convergence_generation']}")
 
 ## 📚 See Also
 
--   [Quick Start Tutorial](Quick-Start-Tutorial) - Get started quickly
--   [Custom Operators Tutorial](Custom-Operators-Tutorial) - Extend the API
--   [Configuration Reference](Configuration-Reference) - All config options
--   [Architecture Deep Dive](Architecture-Deep-Dive) - Internal design
+-   [Quick Start Tutorial](Quick‐Start‐Tutorial) - Get started quickly
+-   [Custom Operators Tutorial](Custom‐Operators‐Tutorial) - Extend the API
+-   [Configuration Reference](Configuration‐Reference) - All config options
+-   [Architecture Deep Dive](Architecture‐Deep‐Dive) - Internal design
