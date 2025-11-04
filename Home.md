@@ -24,19 +24,19 @@ A professional, modular framework for solving the Traveling Salesman Problem usi
 
 Perfect if you're new to genetic algorithms or this project:
 
-1. **[Quick Start Tutorial](Quick-Start-Tutorial)** - Get running in 5 minutes
-2. **[GA Explained](GA-Explained)** - Understand how genetic algorithms work
-3. **[TSP Overview](TSP-Overview)** - Learn about the traveling salesman problem
+1. **[Quick Start Tutorial](Quick‐Start‐Tutorial)** - Get running in 5 minutes
+2. **[GA Explained](GA‐Explained)** - Understand how genetic algorithms work
+3. **[TSP Overview](TSP‐Overview)** - Learn about the traveling salesman problem
 4. **[FAQ](FAQ)** - Common questions answered
 
 ### 👨‍💻 For Developers
 
 For those who want to extend or customize:
 
-1. **[Architecture Deep Dive](Architecture-Deep-Dive)** - Understand the codebase structure
-2. **[Custom Operators Tutorial](Custom-Operators-Tutorial)** - Create your own operators
-3. **[Performance Tuning Guide](Performance-Tuning-Guide)** - Optimize your GA
-4. **[API Reference](API-Reference)** - Complete API documentation
+1. **[Architecture Deep Dive](Architecture‐Deep‐Dive)** - Understand the codebase structure
+2. **[Custom Operators Tutorial](Custom‐Operators‐Tutorial)** - Create your own operators
+3. **[Performance Tuning Guide](Performance‐Tuning‐Guide)** - Optimize your GA
+4. **[API Reference](API‐Reference)** - Complete API documentation
 
 ### 📖 Reference
 
