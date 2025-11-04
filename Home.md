@@ -10,13 +10,13 @@ A professional, modular framework for solving the Traveling Salesman Problem usi
 
 | I want to...                      | Go to...                                               |
 | --------------------------------- | ------------------------------------------------------ |
-| **Understand genetic algorithms** | [GA Explained](GA-Explained)                           |
-| **Run the code quickly**          | [Quick Start Tutorial](Quick-Start-Tutorial)           |
-| **Understand TSP problem**        | [TSP Overview](TSP-Overview)                           |
-| **Create custom operators**       | [Custom Operators Tutorial](Custom-Operators-Tutorial) |
-| **Optimize performance**          | [Performance Tuning Guide](Performance-Tuning-Guide)   |
+| **Understand genetic algorithms** | [GA Explained](GA‐Explained)                           |
+| **Run the code quickly**          | [Quick Start Tutorial](Quick‐Start‐Tutorial)           |
+| **Understand TSP problem**        | [TSP Overview](TSP‐Overview)                           |
+| **Create custom operators**       | [Custom Operators Tutorial](Custom‐Operators‐Tutorial) |
+| **Optimize performance**          | [Performance Tuning Guide](Performance‐Tuning‐Guide)   |
 | **Solve a problem**               | [Troubleshooting](Troubleshooting) or [FAQ](FAQ)       |
-| **See all features**              | [API Reference](API-Reference)                         |
+| **See all features**              | [API Reference](API‐Reference)                         |
 
 ## 📚 Documentation Sections
 
