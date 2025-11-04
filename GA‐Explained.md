@@ -318,10 +318,10 @@ Genetic algorithms are used in:
 
 ## 📚 Further Reading
 
-- [TSP Overview](TSP-Overview) - Learn about the specific problem
-- [Architecture Deep Dive](Architecture-Deep-Dive) - See how it's implemented
-- [Custom Operators Tutorial](Custom-Operators-Tutorial) - Create your own
-- [Performance Tuning](Performance-Tuning-Guide) - Optimize your GA
+- [TSP Overview](TSP‐Overview) - Learn about the specific problem
+- [Architecture Deep Dive](Architecture‐Deep‐Dive) - See how it's implemented
+- [Custom Operators Tutorial](Custom‐Operators‐Tutorial) - Create your own
+- [Performance Tuning](Performance‐Tuning‐Guide) - Optimize your GA
 
 ## 🧪 Try It Yourself
 
@@ -342,4 +342,4 @@ This is evolution in action! 🧬
 
 ---
 
-**Next:** Understand the specific problem → [TSP Overview](TSP-Overview)
+**Next:** Understand the specific problem → [TSP Overview](TSP‐Overview)
