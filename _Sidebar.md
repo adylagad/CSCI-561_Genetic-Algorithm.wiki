@@ -5,28 +5,28 @@
 ---
 
 ### 🚀 Quick Start
-- [Quick Start Tutorial](Quick-Start-Tutorial)
-- [Installation](Quick-Start-Tutorial#step-1-clone-the-repository)
-- [Run Algorithm](Quick-Start-Tutorial#step-4-run-the-algorithm)
+- [Quick Start Tutorial](Quick‐Start‐Tutorial)
+- [Installation](Quick‐Start‐Tutorial#step-1-clone-the-repository)
+- [Run Algorithm](Quick‐Start‐Tutorial#step-4-run-the-algorithm)
 
 ---
 
 ### 📚 Learn
-- [GA Explained](GA-Explained)
-- [TSP Overview](TSP-Overview)
-- [Architecture Deep Dive](Architecture-Deep-Dive)
+- [GA Explained](GA‐Explained)
+- [TSP Overview](TSP‐Overview)
+- [Architecture Deep Dive](Architecture‐Deep‐Dive)
 
 ---
 
 ### 👨‍💻 Develop
-- [Custom Operators Tutorial](Custom-Operators-Tutorial)
-- [API Reference](API-Reference)
+- [Custom Operators Tutorial](Custom‐Operators‐Tutorial)
+- [API Reference](API‐Reference)
 
 ---
 
 ### ⚙️ Configure
-- [Configuration Reference](Configuration-Reference)
-- [Performance Tuning](Performance-Tuning-Guide)
+- [Configuration Reference](Configuration‐Reference)
+- [Performance Tuning](Performance‐Tuning‐Guide)
 
 ---
 
