@@ -42,8 +42,8 @@ For those who want to extend or customize:
 
 Complete documentation:
 
--   **[Configuration Reference](Configuration-Reference)** - All configuration options
--   **[API Reference](API-Reference)** - Full API documentation
+-   **[Configuration Reference](Configuration‐Reference)** - All configuration options
+-   **[API Reference](API‐Reference)** - Full API documentation
 -   **[Troubleshooting](Troubleshooting)** - Common issues and solutions
 -   **[FAQ](FAQ)** - Frequently asked questions
 
@@ -97,4 +97,4 @@ This code is fundamentally different from the original assignment submission. Se
 
 ---
 
-**Ready to start?** → [Quick Start Tutorial](Quick-Start-Tutorial)
+**Ready to start?** → [Quick Start Tutorial](Quick‐Start‐Tutorial)
