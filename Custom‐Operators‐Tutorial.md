@@ -14,7 +14,7 @@ By the end of this tutorial, you'll be able to:
 ## 📋 Prerequisites
 
 - Basic Python knowledge
-- Understanding of [GA Explained](GA-Explained)
+- Understanding of [GA Explained](GA‐Explained)
 - Familiarity with the codebase structure
 
 ## 🚀 Tutorial 1: Custom Mutation Operator
@@ -678,9 +678,9 @@ mutation = HybridMutation(
 
 ## 📚 Further Reading
 
--   [Architecture Deep Dive](Architecture-Deep-Dive) - Understand the codebase
--   [Performance Tuning](Performance-Tuning-Guide) - Optimize your operators
--   [API Reference](API-Reference) - Complete API docs
+-   [Architecture Deep Dive](Architecture‐Deep‐Dive) - Understand the codebase
+-   [Performance Tuning](Performance‐Tuning‐Guide) - Optimize your operators
+-   [API Reference](API‐Reference) - Complete API docs
 
 ## ✅ Checklist
 
