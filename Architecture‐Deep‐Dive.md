@@ -588,9 +588,9 @@ ga = GeneticAlgorithm(selection=selection, ...)
 
 ## 📚 Further Reading
 
--   [Custom Operators Tutorial](Custom-Operators-Tutorial) - Create your own operators
--   [API Reference](API-Reference) - Complete API documentation
--   [Performance Tuning](Performance-Tuning-Guide) - Optimization guide
+-   [Custom Operators Tutorial](Custom‐Operators‐Tutorial) - Create your own operators
+-   [API Reference](API‐Reference) - Complete API documentation
+-   [Performance Tuning](Performance‐Tuning‐Guide) - Optimization guide
 
 ---
 
