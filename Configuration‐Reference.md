@@ -626,8 +626,8 @@ config = GAConfig(
 
 ## 📚 Further Reading
 
--   [Performance Tuning Guide](Performance-Tuning-Guide) - Optimize these parameters
--   [Quick Start Tutorial](Quick-Start-Tutorial) - Get started
+-   [Performance Tuning Guide](Performance‐Tuning‐Guide) - Optimize these parameters
+-   [Quick Start Tutorial](Quick‐Start‐Tutorial) - Get started
 -   [FAQ](FAQ) - Common configuration questions
 
 ---
